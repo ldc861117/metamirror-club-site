@@ -3,118 +3,552 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>MetaMirror Tools | Browser-Local Tax, VAT &amp; B2B Compliance Software</title>
-  <meta name="description" content="Official hub for MetaMirror Tools: 100% client-side Chrome Extensions for Amazon EU/UK VAT invoice auditing and Korean Coupang Hometax expense reconciliation, free browser tax calculators, and B2B compliance MCP servers." />
+  <title>MetaMirror Tools | 100% Browser-Local Privacy Tax, VAT &amp; Compliance Software</title>
+  <meta name="description" content="MetaMirror Tools is an independent software studio building 100% browser-local Manifest V3 Chrome extensions for EU/UK Amazon VAT and Korean Coupang Hometax reconciliation, zero-install web tax diagnostics, and open-source B2B regulatory MCP servers." />
   <link rel="canonical" href="https://metamirror.club/" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="MetaMirror Tools | Browser-Local Tax, VAT &amp; B2B Compliance Software" />
-  <meta property="og:description" content="Privacy-first MV3 Chrome Extensions, zero-upload tax &amp; VAT web calculators, and B2B regulatory compliance MCP servers." />
+  <meta property="og:site_name" content="MetaMirror Tools" />
+  <meta property="og:title" content="MetaMirror Tools | 100% Browser-Local Privacy Tax, VAT &amp; Compliance Software" />
+  <meta property="og:description" content="Verifiable Manifest V3 Chrome extensions, zero-upload tax &amp; VAT web diagnostics, and open-source B2B regulatory compliance MCP servers." />
   <meta property="og:url" content="https://metamirror.club/" />
   <link rel="stylesheet" href="./styles.css" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"MetaMirror Tools","url":"https://metamirror.club/","email":"support@metamirror.club","sameAs":["https://amazon-vat.metamirror.club/","https://coupang.metamirror.club/","https://chromewebstore.google.com/detail/ligpmhcimochonjakjcbgohdoojckjgg","https://chromewebstore.google.com/detail/ogakjogenpophdfifgppijpebigeoinb"]}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"MetaMirror Tools Software Catalog","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"SoftwareApplication","name":"Amazon EU/UK VAT Invoice Auditor & Bulk Exporter","operatingSystem":"Chrome, Edge, Windows, macOS","applicationCategory":"BusinessApplication","url":"https://amazon-vat.metamirror.club/","installUrl":"https://chromewebstore.google.com/detail/ligpmhcimochonjakjcbgohdoojckjgg","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}},{"@type":"ListItem","position":2,"item":{"@type":"SoftwareApplication","name":"쿠팡 구매내역·증빙 엑셀 정리기 (Coupang Expense Reconciler)","operatingSystem":"Chrome, Edge, Windows, macOS","applicationCategory":"BusinessApplication","url":"https://coupang.metamirror.club/","installUrl":"https://chromewebstore.google.com/detail/ogakjogenpophdfifgppijpebigeoinb","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}}]}</script>
+  <script src="./app.js" defer></script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@graph":[{"@type":"Organization","name":"MetaMirror Tools","url":"https://metamirror.club/","email":"support@metamirror.club","description":"Independent software studio building 100% browser-local privacy tax, VAT, expense reconciliation, and B2B regulatory compliance software.","sameAs":["https://amazon-vat.metamirror.club/","https://coupang.metamirror.club/","https://chromewebstore.google.com/detail/ligpmhcimochonjakjcbgohdoojckjgg","https://chromewebstore.google.com/detail/ogakjogenpophdfifgppijpebigeoinb"]},{"@type":"WebSite","name":"MetaMirror Tools","url":"https://metamirror.club/"},{"@type":"ItemList","name":"MetaMirror Tools Browser-Local Software Catalog","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"SoftwareApplication","name":"Amazon EU/UK VAT Invoice Auditor & Bulk Exporter","softwareVersion":"1.1.2","operatingSystem":"Chrome, Edge, Windows, macOS","applicationCategory":"BusinessApplication","url":"https://amazon-vat.metamirror.club/","installUrl":"https://chromewebstore.google.com/detail/ligpmhcimochonjakjcbgohdoojckjgg","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}},{"@type":"ListItem","position":2,"item":{"@type":"SoftwareApplication","name":"쿠팡 구매내역·증빙 엑셀 정리기 (Coupang Expense Reconciler)","softwareVersion":"1.3.1","operatingSystem":"Chrome, Edge, Windows, macOS","applicationCategory":"BusinessApplication","url":"https://coupang.metamirror.club/","installUrl":"https://chromewebstore.google.com/detail/ogakjogenpophdfifgppijpebigeoinb","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}}]}]}
+  </script>
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
   <header class="site-header">
     <div class="container nav-inner">
-      <a href="https://metamirror.club/" class="brand-link">
-        <span class="brand-icon" aria-hidden="true">M</span>
-        <span>
+      <a href="https://metamirror.club/" class="brand-link" aria-label="MetaMirror Tools Home">
+        <svg class="brand-mark" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="36" height="36" rx="9" fill="#0B1528" />
+          <path d="M18 5.5L28 9.75V17.4C28 23.65 23.72 28.92 18 30.75C12.28 28.92 8 23.65 8 17.4V9.75L18 5.5Z" stroke="#10B981" stroke-width="1.8" />
+          <path d="M13 22V13.8L18 18.6L23 13.8V22" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M18 10.2V25.5" stroke="#60A5FA" stroke-width="1.2" stroke-dasharray="2 2" />
+        </svg>
+        <span class="brand-text">
           <span class="brand-title">MetaMirror Tools</span>
-          <span class="brand-sub">Privacy-First Tax, VAT &amp; B2B Compliance Utilities</span>
+          <span class="brand-sub">Browser-Local Compliance Software</span>
         </span>
       </a>
+
       <nav class="nav-links" aria-label="Primary Navigation">
-        <a href="https://amazon-vat.metamirror.club/">Amazon EU/UK VAT</a>
-        <a href="https://coupang.metamirror.club/">Coupang Expense (KR)</a>
-        <a href="#free-tools">Free Calculators &amp; Guides</a>
-        <a href="#b2b-mcp">B2B Compliance MCPs</a>
-        <a href="#privacy-support">Privacy &amp; Support</a>
+        <a href="#extensions">Extensions</a>
+        <a href="#diagnostics">Free Diagnostics</a>
+        <a href="#architecture">Privacy &amp; MV3</a>
+        <a href="#use-cases">Use Cases</a>
+        <a href="#b2b-mcp">B2B MCPs</a>
+        <a href="#trust-legal">Trust &amp; Support</a>
         <a href="mailto:support@metamirror.club" class="support-pill">support@metamirror.club</a>
       </nav>
+
+      <button type="button" id="mobile-menu-toggle" class="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-nav-drawer" aria-label="Toggle navigation menu">
+        <svg class="mobile-menu-icon" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M3 5.5H17M3 10H17M3 14.5H17" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+        </svg>
+        <span>Menu</span>
+      </button>
     </div>
+
+    <nav id="mobile-nav-drawer" class="mobile-drawer" aria-label="Mobile Navigation" hidden>
+      <div class="mobile-drawer-inner">
+        <a href="#extensions">Extensions</a>
+        <a href="#diagnostics">Free Diagnostics</a>
+        <a href="#architecture">Privacy &amp; MV3</a>
+        <a href="#use-cases">Use Cases</a>
+        <a href="#b2b-mcp">B2B MCPs</a>
+        <a href="#trust-legal">Trust &amp; Support</a>
+        <a href="mailto:support@metamirror.club" class="support-pill">support@metamirror.club</a>
+      </div>
+    </nav>
   </header>
 
-  <main>
+  <main id="main-content">
     <section class="hero">
       <div class="container">
-        <div class="hero-badge">Official Publisher Hub · 100% Client-Side Browser Processing · Zero Order Server Uploads</div>
-        <h1>Accountant-Ready Tax, VAT &amp; Expense Automation<br />Built Strictly Inside Your Browser</h1>
-        <p class="lead">MetaMirror Tools builds lightweight Manifest V3 browser extensions, zero-install web tax diagnostics, and deterministic B2B regulatory MCP servers for European/UK Amazon businesses, Korean SMBs, and global finance automation teams.</p>
+        <div class="hero-eyebrow">
+          <span class="hero-dot" aria-hidden="true"></span>
+          <span>Independent Software Studio · 100% Client-Side Browser Execution · Zero Order Uploads</span>
+        </div>
+        <h1>Browser-Local Tax, VAT &amp; Compliance Software — Sensitive Orders Never Leave Your Device</h1>
+        <p class="hero-lead">MetaMirror Tools builds Manifest V3 Chrome extensions for EU/UK Amazon VAT and Korean Coupang Hometax reconciliation, zero-install web tax diagnostics, and open-source B2B regulatory MCP servers.</p>
         <div class="cta-row">
-          <a href="https://amazon-vat.metamirror.club/" class="btn btn-emerald">Amazon EU/UK VAT Auditor →</a>
-          <a href="https://coupang.metamirror.club/" class="btn btn-outline-light">쿠팡 구매내역·증빙 정리기 (KR) →</a>
-          <a href="https://amazon-vat.metamirror.club/vat-reclaim-calculator.html" class="btn btn-outline-light">Free VAT Exposure Calculator</a>
-          <a href="https://coupang.metamirror.club/coupang-split-delivery-vat-checker.html" class="btn btn-outline-light">무료 쿠팡 부가세 진단기</a>
+          <a href="#extensions" class="btn btn-primary">Explore Browser Extensions →</a>
+          <a href="#diagnostics" class="btn btn-cobalt">Launch Free Tax Diagnostics</a>
+          <a href="#architecture" class="btn btn-secondary">Inspect MV3 Privacy Proof</a>
+        </div>
+
+        <div class="trust-strip" aria-label="Verifiable privacy and licensing metrics">
+          <div class="metric-card is-emerald">
+            <strong class="metric-value">0 Bytes</strong>
+            <span class="metric-label">Order &amp; invoice data uploaded to external servers</span>
+          </div>
+          <div class="metric-card">
+            <strong class="metric-value">3 Permissions</strong>
+            <span class="metric-label">Minimal MV3 scope (<code>storage</code>, <code>activeTab</code>, <code>downloads</code>)</span>
+          </div>
+          <div class="metric-card is-emerald">
+            <strong class="metric-value">0 Trackers</strong>
+            <span class="metric-label">Zero analytics, cookies, or third-party scripts</span>
+          </div>
+          <div class="metric-card">
+            <strong class="metric-value">14-Day Refund</strong>
+            <span class="metric-label">One-time Lifetime Pro via Creem MoR</span>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="section">
+    <section id="extensions" class="section">
       <div class="container">
         <div class="section-head">
-          <span class="eyebrow">Flagship Chrome Extensions (Manifest V3)</span>
+          <span class="eyebrow">01 · Flagship Chrome Extensions (Manifest V3)</span>
           <h2>Zero-Backend Browser Extensions for Accounting &amp; Tax Teams</h2>
-          <p>All order parsing, deduplication, PDF bundling, and Excel/CSV generation run 100% locally in Chrome and Chromium-based browsers.</p>
+          <p>Deterministic client-side parsing, deduplication, PDF bundling, and workbook exports executed strictly inside your active Chromium session.</p>
         </div>
-        <div class="grid-2">
-          <article class="card">
-            <span class="card-tag emerald">EU &amp; UK · 10 Amazon Marketplaces</span>
+
+        <div class="extensions-grid">
+          <article class="product-card">
+            <div class="product-top">
+              <span class="tag emerald">EU &amp; UK · 10 Amazon Marketplaces</span>
+              <span class="tag neutral">MV3 v1.1.2</span>
+            </div>
             <h3><a href="https://amazon-vat.metamirror.club/">Amazon EU/UK VAT Invoice Auditor &amp; Bulk Exporter</a></h3>
-            <p>Automatically separates official deductible VAT Invoice PDFs from non-deductible Order Summaries across Amazon .de, .co.uk, .fr, .it, .es, .nl, .se, .pl, .com.be, and .ie. Flags missing 3P seller VAT invoices with 6-language follow-up templates, bundles PDFs into a clean local ZIP, and exports a 4-sheet Excel workbook ready for QuickBooks Online, Xero, FreeAgent, and DATEV.</p>
-            <ul class="feature-list">
-              <li><span class="check-dot">→</span><a href="https://amazon-vat.metamirror.club/">Official Product Site &amp; Documentation</a></li>
-              <li><span class="check-dot">→</span><a href="https://chromewebstore.google.com/detail/ligpmhcimochonjakjcbgohdoojckjgg" rel="noopener">Install on Chrome Web Store (Free Tier + $19.99 Lifetime Pro)</a></li>
-              <li><span class="check-dot">→</span><a href="https://amazon-vat.metamirror.club/vat-reclaim-calculator.html">Free EU/UK Missing VAT Exposure &amp; Reclaim Calculator</a></li>
-              <li><span class="check-dot">→</span><a href="https://amazon-vat.metamirror.club/missing-vat-tool.html">Free 6-Language Amazon Seller VAT Invoice Request Generator</a></li>
+            <p class="product-scope">Covers 10 EU/UK Amazon marketplaces (.de, .co.uk, .fr, .it, .es, .nl, .se, .pl, .com.be, .ie) in 6 languages.</p>
+            <p class="product-desc">Separates deductible VAT Invoice and Credit Note PDFs from non-deductible Order Summaries, flags missing 3rd-party seller invoices with 6-language follow-up templates, and compiles cleanly named local PDF ZIP archives alongside 4-sheet Excel (.xls) and UTF-8 CSV workbooks.</p>
+
+            <div class="compat-row" aria-label="Accounting software compatibility">
+              <span class="compat-pill">QuickBooks Online</span>
+              <span class="compat-pill">Xero</span>
+              <span class="compat-pill">FreeAgent</span>
+              <span class="compat-pill">DATEV</span>
+              <span class="compat-pill">Local PDF ZIP + .xls / CSV</span>
+            </div>
+
+            <div class="pricing-strip">
+              <div class="pricing-tier">
+                <strong>Forever Free</strong>
+                <span>5 orders/month + full missing-VAT preview</span>
+              </div>
+              <div class="pricing-tier">
+                <strong>$19.99 One-Time Lifetime Pro</strong>
+                <span>Up to 3 devices · No subscription</span>
+              </div>
+            </div>
+
+            <div class="product-actions">
+              <a href="https://chromewebstore.google.com/detail/ligpmhcimochonjakjcbgohdoojckjgg" class="btn btn-primary btn-sm" rel="noopener">Install on Chrome Web Store →</a>
+              <a href="https://amazon-vat.metamirror.club/" class="btn btn-secondary btn-sm">Official Product Site</a>
+            </div>
+
+            <ul class="quick-links">
+              <li><span class="arrow" aria-hidden="true">→</span><a href="https://amazon-vat.metamirror.club/vat-reclaim-calculator.html">Free EU/UK VAT Reclaim Calculator</a></li>
+              <li><span class="arrow" aria-hidden="true">→</span><a href="https://amazon-vat.metamirror.club/missing-vat-tool.html">Free 6-Language Seller VAT Invoice Request Generator</a></li>
             </ul>
           </article>
 
-          <article class="card">
-            <span class="card-tag">South Korea · Corporate Card &amp; Hometax VAT</span>
+          <article class="product-card">
+            <div class="product-top">
+              <span class="tag">South Korea · Corporate Card &amp; Hometax VAT</span>
+              <span class="tag neutral">MV3 v1.3.1</span>
+            </div>
             <h3><a href="https://coupang.metamirror.club/">쿠팡 구매내역·증빙 엑셀 정리기 (Coupang Expense Reconciler)</a></h3>
-            <p>Deduplicates multi-box Rocket split deliveries by unique Order ID, computes exact net corporate card charges after Coupang Cash deductions, and exports a 4-sheet UTF-8 BOM Excel (.xls) &amp; CSV workbook ready for Korean Hometax VAT filing, Microsoft Excel, and Hancom Cell.</p>
-            <ul class="feature-list">
-              <li><span class="check-dot">→</span><a href="https://coupang.metamirror.club/">공식 제품 사이트 · Official Product Overview</a></li>
-              <li><span class="check-dot">→</span><a href="https://chromewebstore.google.com/detail/ogakjogenpophdfifgppijpebigeoinb" rel="noopener">Chrome 웹 스토어 무료 설치 (Free Tier + $9.99 Lifetime Pro)</a></li>
-              <li><span class="check-dot">→</span><a href="https://coupang.metamirror.club/coupang-split-delivery-vat-checker.html">무료 분리배송·1월 부가세 자가진단기 (CSV &amp; Paste Checker)</a></li>
-              <li><span class="check-dot">→</span><a href="https://coupang.metamirror.club/hometax-vat-guide.html">1월 부가세 홈택스 선택불공제 실무 가이드</a></li>
+            <p class="product-scope">Built for South Korea corporate card closing &amp; Hometax VAT preparation (mc.coupang.com, www.coupang.com).</p>
+            <p class="product-desc">Deduplicates multi-box Rocket split deliveries by unique Order ID, calculates exact net card charges (Gross − Coupang Cash), provides a 1-click Business vs Personal filter, and exports 4-sheet UTF-8 BOM Excel (.xls) &amp; CSV workbooks (주문요약, 품목상세, 증빙매칭, 확인필요).</p>
+
+            <div class="compat-row" aria-label="Accounting software compatibility">
+              <span class="compat-pill">Hometax VAT</span>
+              <span class="compat-pill">Windows &amp; Mac Excel</span>
+              <span class="compat-pill">Hancom Cell (한셀)</span>
+              <span class="compat-pill">4-Sheet UTF-8 BOM .xls / CSV</span>
+            </div>
+
+            <div class="pricing-strip">
+              <div class="pricing-tier">
+                <strong>Forever Free</strong>
+                <span>20 unique orders/month</span>
+              </div>
+              <div class="pricing-tier">
+                <strong>$9.99 One-Time Lifetime Pro</strong>
+                <span>Multi-month batch export · Up to 3 devices · No subscription</span>
+              </div>
+            </div>
+
+            <div class="product-actions">
+              <a href="https://chromewebstore.google.com/detail/ogakjogenpophdfifgppijpebigeoinb" class="btn btn-primary btn-sm" rel="noopener">Install on Chrome Web Store →</a>
+              <a href="https://coupang.metamirror.club/" class="btn btn-secondary btn-sm">Official Product Site</a>
+            </div>
+
+            <ul class="quick-links">
+              <li><span class="arrow" aria-hidden="true">→</span><a href="https://coupang.metamirror.club/coupang-split-delivery-vat-checker.html">Free Split-Delivery &amp; VAT Checker (쿠팡 분리배송·부가세 진단기)</a></li>
+              <li><span class="arrow" aria-hidden="true">→</span><a href="https://coupang.metamirror.club/hometax-vat-guide.html">Jan Hometax VAT Guide (1월 부가세 홈택스 선택불공제 가이드)</a></li>
             </ul>
           </article>
         </div>
       </div>
     </section>
 
-    <section id="free-tools" class="section section-alt">
+    <section id="architecture" class="section section-alt">
       <div class="container">
         <div class="section-head">
-          <span class="eyebrow">Zero-Install Web Calculators &amp; Regional Tax Guides</span>
-          <h2>Free Browser Tools &amp; Step-by-Step Accounting Guides</h2>
-          <p>Run instant pre-audit checks in your browser without creating an account or uploading files to any server.</p>
+          <span class="eyebrow">02 · Verifiable Privacy &amp; MV3 Transparent Architecture</span>
+          <h2>Auditable Local-Only Execution — Inspect Every Permission Before You Install</h2>
+          <p>Privacy is enforced by Chrome Manifest V3 sandboxing rather than policy promises alone. Inspect our local dataflow boundary, exact manifest permissions, and open-source repositories below.</p>
         </div>
-        <div class="grid-2">
-          <div class="card">
-            <span class="card-tag">European &amp; UK Tax / Compliance Guides</span>
-            <h3>Amazon VAT, EU E-Invoicing &amp; Ad Moderation</h3>
-            <ul class="feature-list">
-              <li><span class="check-dot">✓</span><a href="https://amazon-vat.metamirror.club/amazon-ust-rechnung-datev.html">Germany (§ 14 UStG): Amazon Rechnung fehlt &amp; DATEV Vorsteuer Guide</a></li>
-              <li><span class="check-dot">✓</span><a href="https://amazon-vat.metamirror.club/amazon-uk-hmrc-vat-invoice-xero.html">United Kingdom (HMRC Notice 700): Missing Amazon VAT Invoices for Xero &amp; QuickBooks</a></li>
-              <li><span class="check-dot">✓</span><a href="https://amazon-vat.metamirror.club/amazon-facture-tva-manquante.html">France (CGI Art. 289): Récupérer une Facture TVA Amazon Manquante</a></li>
-              <li><span class="check-dot">✓</span><a href="https://amazon-vat.metamirror.club/eu-einvoice-excel-reconciler.html">EU EN 16931 E-Invoice (UBL / XRechnung / Factur-X XML) to Excel Reconciler</a></li>
-              <li><span class="check-dot">✓</span><a href="https://amazon-vat.metamirror.club/amazon-sbv-ugc-checker.html">Amazon Sponsored Brands Video (SBV) &amp; UGC Policy Pre-Flight Checker</a></li>
-              <li><span class="check-dot">✓</span><a href="https://amazon-vat.metamirror.club/b2b-vat-ptax-api-mcp.html">B2B EU VIES VAT &amp; Official Central Bank FX API/MCP + Free n8n Template</a></li>
+
+        <div class="diagram-card">
+          <div class="diagram-header">
+            <h3>Local Browser Sandbox vs. External Network Boundary</h3>
+            <span class="tag emerald">Zero Server Order Uploads</span>
+          </div>
+          <div class="dataflow-wrap">
+            <svg class="dataflow-svg" viewBox="0 0 920 322" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="svg-dataflow-title svg-dataflow-desc">
+              <title id="svg-dataflow-title">MetaMirror Tools Local-Only Browser Dataflow Diagram</title>
+              <desc id="svg-dataflow-desc">Order pages are parsed locally on explicit user click inside the local browser sandbox and saved directly to local disk. Sensitive order data never crosses the hard network boundary. Only optional Pro license activation contacts license-api.metamirror.club with license_key and anonymous_device_id.</desc>
+              <rect x="12" y="12" width="596" height="298" rx="14" fill="#F8FAFC" stroke="#059669" stroke-width="2" />
+              <rect x="26" y="24" width="280" height="26" rx="13" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1" />
+              <text x="40" y="41" fill="#047857" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11.5" font-weight="800">LOCAL BROWSER SANDBOX (YOUR DEVICE)</text>
+              <rect x="28" y="68" width="124" height="106" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" />
+              <text x="40" y="90" fill="#1D4ED8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">STEP 01</text>
+              <text x="40" y="110" fill="#0B1528" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="800">Logged-in</text>
+              <text x="40" y="127" fill="#0B1528" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="800">Order Page</text>
+              <text x="40" y="148" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="10.5">Amazon EU/UK</text>
+              <text x="40" y="162" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="10.5">or Coupang</text>
+              <path d="M154 121H172M167 116L173 121L167 126" stroke="#059669" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              <rect x="176" y="68" width="124" height="106" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" />
+              <text x="188" y="90" fill="#1D4ED8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">STEP 02</text>
+              <text x="188" y="110" fill="#0B1528" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="800">On-Click Local</text>
+              <text x="188" y="127" fill="#0B1528" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="800">DOM Parser</text>
+              <text x="188" y="148" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">activeTab only</text>
+              <text x="188" y="162" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="10.5">User-triggered</text>
+              <path d="M302 121H320M315 116L321 121L315 126" stroke="#059669" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              <rect x="324" y="68" width="124" height="106" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" />
+              <text x="336" y="90" fill="#1D4ED8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">STEP 03</text>
+              <text x="336" y="110" fill="#0B1528" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="800">Local Dedup &amp;</text>
+              <text x="336" y="127" fill="#0B1528" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="800">ZIP / Excel</text>
+              <text x="336" y="148" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="10.5">4-Sheet Builder</text>
+              <text x="336" y="162" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="10.5">In-Memory Only</text>
+              <path d="M450 121H468M463 116L469 121L463 126" stroke="#059669" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              <rect x="472" y="68" width="122" height="106" rx="10" fill="#0B1528" stroke="#0B1528" stroke-width="1.5" />
+              <text x="484" y="90" fill="#6EE7B7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">STEP 04</text>
+              <text x="484" y="110" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="800">Direct Local</text>
+              <text x="484" y="127" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="800">File Download</text>
+              <text x="484" y="148" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">downloads API</text>
+              <text x="484" y="162" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="10.5">.zip / .xls / .csv</text>
+              <rect x="28" y="194" width="566" height="98" rx="10" fill="#FFF1F2" stroke="#FECDD3" stroke-width="1.5" />
+              <text x="44" y="217" fill="#BE123C" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12" font-weight="800">HARD BOUNDARY WALL — NEVER TRANSMITTED OFF-DEVICE:</text>
+              <text x="44" y="237" fill="#881337" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12">Order totals · Line items · Seller invoice PDFs</text>
+              <text x="44" y="255" fill="#881337" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12">Street addresses · Phone numbers · Payment card numbers</text>
+              <text x="44" y="276" fill="#9F1239" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">CSP: script-src 'self'; object-src 'self';  |  Zero remote code execution</text>
+              <line x1="636" y1="16" x2="636" y2="306" stroke="#BE123C" stroke-width="2.5" stroke-dasharray="7 5" />
+              <rect x="615" y="122" width="42" height="58" rx="8" fill="#BE123C" />
+              <text x="636" y="146" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="800">DATA</text>
+              <text x="636" y="161" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="800">STOP</text>
+              <rect x="664" y="12" width="244" height="298" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" />
+              <rect x="678" y="24" width="216" height="26" rx="13" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" />
+              <text x="692" y="41" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" font-weight="800">EXTERNAL NETWORK BOUNDARY</text>
+              <rect x="678" y="68" width="216" height="74" rx="10" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.5" />
+              <text x="692" y="90" fill="#047857" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="800">Free Tier: 0 API Calls</text>
+              <text x="692" y="110" fill="#065F46" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11.5">Operates 100% offline from</text>
+              <text x="692" y="126" fill="#065F46" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11.5">MetaMirror servers at all times.</text>
+              <rect x="678" y="156" width="216" height="136" rx="10" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.5" />
+              <text x="692" y="178" fill="#1D4ED8" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="800">Optional Pro Verification</text>
+              <text x="692" y="198" fill="#1E3A8A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.2">license-api.metamirror.club</text>
+              <text x="692" y="218" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11.5">Validates only two fields:</text>
+              <text x="692" y="236" fill="#0F172A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">(license_key,</text>
+              <text x="692" y="252" fill="#0F172A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5"> anonymous_device_id)</text>
+            </svg>
+          </div>
+          <p class="diagram-caption"><strong>Exact Network Boundary:</strong> Free Tier executes with zero external API calls. Only when explicitly activating an optional Pro license does the extension contact <code>license-api.metamirror.club</code> to verify <code>(license_key, anonymous_device_id)</code>.</p>
+        </div>
+
+        <div class="proof-panel">
+          <div class="proof-tabs" role="tablist" aria-label="MV3 Manifest Permissions and Open-Source Audit">
+            <button type="button" class="proof-tab" role="tab" id="tab-amazon-mv3" aria-selected="true" aria-controls="panel-amazon-mv3" tabindex="0">Amazon VAT Auditor (manifest.json v1.1.2)</button>
+            <button type="button" class="proof-tab" role="tab" id="tab-coupang-mv3" aria-selected="false" aria-controls="panel-coupang-mv3" tabindex="-1">Coupang Reconciler (manifest.json v1.3.1)</button>
+            <button type="button" class="proof-tab" role="tab" id="tab-self-audit" aria-selected="false" aria-controls="panel-self-audit" tabindex="-1">Open-Source Proof &amp; 15s DevTools Audit</button>
+          </div>
+
+          <div class="proof-body" role="tabpanel" id="panel-amazon-mv3" aria-labelledby="tab-amazon-mv3">
+            <div class="proof-panel-head">
+              <h4>Amazon EU/UK VAT Invoice Auditor — Published MV3 Permission Scope</h4>
+              <span class="tag neutral">Manifest V3 · v1.1.2</span>
+            </div>
+<pre class="code-block"><code>{
+  <span class="tok-key">"manifest_version"</span>: <span class="tok-num">3</span>,
+  <span class="tok-key">"version"</span>: <span class="tok-str">"1.1.2"</span>,
+  <span class="tok-key">"permissions"</span>: [<span class="tok-str">"storage"</span>, <span class="tok-str">"activeTab"</span>, <span class="tok-str">"downloads"</span>],
+  <span class="tok-key">"host_permissions"</span>: [
+    <span class="tok-str">"https://www.amazon.de/*"</span>,    <span class="tok-str">"https://www.amazon.co.uk/*"</span>,
+    <span class="tok-str">"https://www.amazon.fr/*"</span>,    <span class="tok-str">"https://www.amazon.it/*"</span>,
+    <span class="tok-str">"https://www.amazon.es/*"</span>,    <span class="tok-str">"https://www.amazon.nl/*"</span>,
+    <span class="tok-str">"https://www.amazon.se/*"</span>,    <span class="tok-str">"https://www.amazon.pl/*"</span>,
+    <span class="tok-str">"https://www.amazon.com.be/*"</span>, <span class="tok-str">"https://www.amazon.ie/*"</span>
+  ],
+  <span class="tok-key">"content_security_policy"</span>: {
+    <span class="tok-key">"extension_pages"</span>: <span class="tok-str">"script-src 'self'; object-src 'self';"</span>
+  }
+}</code></pre>
+            <div class="not-requested-bar">
+              <strong>Explicitly NOT requested:</strong>
+              <span class="deny-pill">cookies</span>
+              <span class="deny-pill">webRequest</span>
+              <span class="deny-pill">history</span>
+              <span class="deny-pill">&lt;all_urls&gt;</span>
+            </div>
+          </div>
+
+          <div class="proof-body" role="tabpanel" id="panel-coupang-mv3" aria-labelledby="tab-coupang-mv3">
+            <div class="proof-panel-head">
+              <h4>쿠팡 구매내역·증빙 엑셀 정리기 — Published MV3 Permission Scope</h4>
+              <span class="tag neutral">Manifest V3 · v1.3.1</span>
+            </div>
+<pre class="code-block"><code>{
+  <span class="tok-key">"manifest_version"</span>: <span class="tok-num">3</span>,
+  <span class="tok-key">"version"</span>: <span class="tok-str">"1.3.1"</span>,
+  <span class="tok-key">"permissions"</span>: [<span class="tok-str">"storage"</span>, <span class="tok-str">"activeTab"</span>, <span class="tok-str">"downloads"</span>],
+  <span class="tok-key">"host_permissions"</span>: [
+    <span class="tok-str">"https://mc.coupang.com/*"</span>,
+    <span class="tok-str">"https://www.coupang.com/*"</span>
+  ],
+  <span class="tok-key">"content_security_policy"</span>: {
+    <span class="tok-key">"extension_pages"</span>: <span class="tok-str">"script-src 'self'; object-src 'self';"</span>
+  }
+}</code></pre>
+            <div class="not-requested-bar">
+              <strong>Explicitly NOT requested:</strong>
+              <span class="deny-pill">cookies</span>
+              <span class="deny-pill">webRequest</span>
+              <span class="deny-pill">history</span>
+              <span class="deny-pill">&lt;all_urls&gt;</span>
+            </div>
+          </div>
+
+          <div class="proof-body" role="tabpanel" id="panel-self-audit" aria-labelledby="tab-self-audit">
+            <div class="proof-panel-head">
+              <h4>15-Second Chrome DevTools Self-Audit &amp; Public Auditable Repositories</h4>
+              <button type="button" id="copy-audit-btn" class="btn btn-secondary btn-sm">Copy 15s Audit Steps</button>
+            </div>
+            <div class="audit-grid">
+              <div class="audit-step">
+                <span class="step-num">1</span>
+                <h5>Open Chrome DevTools → Network</h5>
+                <p>Press <code>F12</code> (or <code>Cmd+Opt+I</code>), open the <strong>Network</strong> tab, enable Preserve Log, and clear existing entries.</p>
+              </div>
+              <div class="audit-step">
+                <span class="step-num">2</span>
+                <h5>Trigger a Free Tier Export</h5>
+                <p>Run a Free Tier order scan and local export on an Amazon EU/UK or Coupang orders page.</p>
+              </div>
+              <div class="audit-step">
+                <span class="step-num">3</span>
+                <h5>Verify Zero Outbound Uploads</h5>
+                <p>Confirm zero outbound <code>POST</code> or <code>fetch</code> requests to any MetaMirror or third-party server.</p>
+              </div>
+            </div>
+
+            <div class="repo-grid">
+              <a href="https://github.com/ldc861117/global-b2b-compliance-mcp" class="repo-link-card" rel="noopener">
+                <strong>View Global B2B Compliance MCP on GitHub →</strong>
+                <span>Public open-source EU VIES VAT, PTAX FX &amp; Federal Register MCP server</span>
+              </a>
+              <a href="https://github.com/ldc861117/jev-perspective-video-safety-gate-mcp" class="repo-link-card" rel="noopener">
+                <strong>View Perspective &amp; Video Safety Gate MCP on GitHub →</strong>
+                <span>Public open-source toxicity migration &amp; multimodal video safety gate</span>
+              </a>
+              <a href="https://github.com/ldc861117/industrial-compliance-lab-cas-mcp" class="repo-link-card" rel="noopener">
+                <strong>View Industrial LabScope &amp; CAS MCP on GitHub →</strong>
+                <span>Public open-source CPSC eFiling lab accreditation &amp; CAS screening server</span>
+              </a>
+              <a href="https://github.com/ldc861117/metamirror-club-site" class="repo-link-card" rel="noopener">
+                <strong>Inspect MetaMirror Brand Hub Source on GitHub →</strong>
+                <span>Public static HTML/CSS/JS source verifying 0 external trackers &amp; 0 CDNs</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="diagnostics" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">03 · Free Zero-Install Online Diagnostics &amp; Practical Guides</span>
+          <h2>Browser-Local Tax Calculators, Pre-Audit Checkers &amp; Regional Guides</h2>
+          <p>Run instant deterministic checks directly inside your browser tab — no account registration, no file uploads, and zero server storage.</p>
+        </div>
+
+        <div class="filter-bar">
+          <div class="filter-pills" role="group" aria-label="Filter browser-local diagnostics by category">
+            <button type="button" class="filter-pill" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="filter-pill" data-filter="eu-vat" aria-pressed="false">EU/UK VAT &amp; E-Invoice</button>
+            <button type="button" class="filter-pill" data-filter="kr-hometax" aria-pressed="false">Korea Hometax</button>
+            <button type="button" class="filter-pill" data-filter="regulatory" aria-pressed="false">Regulatory &amp; Ad Safety</button>
+          </div>
+          <span id="diagnostics-count" class="filter-status" aria-live="polite">Showing 7 of 7 browser-local diagnostics</span>
+        </div>
+
+        <div class="diagnostics-grid">
+          <article class="diag-card" data-category="eu-vat">
+            <div class="diag-badges">
+              <span class="tag emerald">Zero Login · Browser-Local</span>
+              <span class="tag">EU/UK VAT</span>
+            </div>
+            <h3>EU/UK Missing VAT Exposure &amp; Reclaim Calculator</h3>
+            <p>Quantify unrecovered input VAT across EU and UK Amazon business purchases when 3rd-party sellers omit valid tax invoices.</p>
+            <a href="https://amazon-vat.metamirror.club/vat-reclaim-calculator.html" class="diag-launch">Launch Diagnostic →</a>
+          </article>
+
+          <article class="diag-card" data-category="eu-vat">
+            <div class="diag-badges">
+              <span class="tag emerald">Zero Login · Browser-Local</span>
+              <span class="tag">EU/UK VAT</span>
+            </div>
+            <h3>6-Language Amazon Seller VAT Invoice Request Generator</h3>
+            <p>Generate compliant statutory VAT invoice follow-up messages in English, German, French, Italian, Spanish, and Dutch.</p>
+            <a href="https://amazon-vat.metamirror.club/missing-vat-tool.html" class="diag-launch">Launch Generator →</a>
+          </article>
+
+          <article class="diag-card" data-category="kr-hometax">
+            <div class="diag-badges">
+              <span class="tag emerald">Zero Login · Browser-Local</span>
+              <span class="tag amber">Korea Hometax</span>
+            </div>
+            <h3>Coupang Split-Delivery &amp; Jan VAT Self-Checker (쿠팡 분리배송·부가세 자가진단기)</h3>
+            <p>Detect duplicated Rocket split-delivery order rows and Coupang Cash card statement variances before Korean Hometax VAT filing.</p>
+            <a href="https://coupang.metamirror.club/coupang-split-delivery-vat-checker.html" class="diag-launch">Launch Checker →</a>
+          </article>
+
+          <article class="diag-card" data-category="eu-vat">
+            <div class="diag-badges">
+              <span class="tag emerald">Zero Login · Browser-Local</span>
+              <span class="tag">EU E-Invoice</span>
+            </div>
+            <h3>EU EN 16931 E-Invoice (UBL / XRechnung / Factur-X XML) to Excel Reconciler</h3>
+            <p>Parse structured European XML e-invoices strictly inside your browser into clean Excel-ready reconciliation tables.</p>
+            <a href="https://amazon-vat.metamirror.club/eu-einvoice-excel-reconciler.html" class="diag-launch">Launch Reconciler →</a>
+          </article>
+
+          <article class="diag-card" data-category="regulatory">
+            <div class="diag-badges">
+              <span class="tag emerald">Zero Login · Browser-Local</span>
+              <span class="tag neutral">Ad Safety</span>
+            </div>
+            <h3>Amazon SBV &amp; UGC Ad Policy Pre-Flight Checker</h3>
+            <p>Pre-screen Sponsored Brands Video (SBV) and user-generated ad creative copy against policy and moderation constraints locally.</p>
+            <a href="https://amazon-vat.metamirror.club/amazon-sbv-ugc-checker.html" class="diag-launch">Launch Pre-Checker →</a>
+          </article>
+
+          <article class="diag-card" data-category="regulatory">
+            <div class="diag-badges">
+              <span class="tag emerald">Zero Login · Browser-Local</span>
+              <span class="tag neutral">Trade &amp; CBAM</span>
+            </div>
+            <h3>EN 10204 3.1 MTC Chemistry, Section 232 &amp; EU CBAM Tariff Diagnostic</h3>
+            <p>Cross-check Mill Test Certificate alloy chemistry tolerances alongside US Section 232 and EU CBAM tariff exposure estimates.</p>
+            <a href="https://amazon-vat.metamirror.club/labs/mtc-cbam-specforge-diagnostic.html" class="diag-launch">Launch Diagnostic →</a>
+          </article>
+
+          <article class="diag-card" data-category="regulatory">
+            <div class="diag-badges">
+              <span class="tag emerald">Zero Login · Browser-Local</span>
+              <span class="tag neutral">Rule Audit</span>
+            </div>
+            <h3>PolyYield RuleGuard — LP Yield &amp; Resolution Rule Risk Auditor</h3>
+            <p>Inspect liquidity pool yield assumptions and market resolution rule edge cases locally with deterministic risk flags.</p>
+            <a href="https://amazon-vat.metamirror.club/labs/polyyield-ruleguard.html" class="diag-launch">Launch Auditor →</a>
+          </article>
+        </div>
+
+        <h3 class="guides-heading">Regional Tax &amp; Compliance Practical Guides</h3>
+        <div class="guides-grid">
+          <div class="guide-panel">
+            <span class="tag">EU / UK &amp; Global Reference Index</span>
+            <h4>European VAT Law, E-Invoicing &amp; B2B API Workflows</h4>
+            <ul class="guide-list">
+              <li><span class="guide-check" aria-hidden="true">✓</span><a href="https://amazon-vat.metamirror.club/amazon-ust-rechnung-datev.html">Germany (§ 14 UStG): Amazon Rechnung fehlt &amp; DATEV Vorsteuer Guide</a></li>
+              <li><span class="guide-check" aria-hidden="true">✓</span><a href="https://amazon-vat.metamirror.club/amazon-uk-hmrc-vat-invoice-xero.html">UK (HMRC Notice 700): Missing Amazon VAT Invoices for Xero &amp; QuickBooks</a></li>
+              <li><span class="guide-check" aria-hidden="true">✓</span><a href="https://amazon-vat.metamirror.club/amazon-facture-tva-manquante.html">France (CGI Art. 289): Récupérer une Facture TVA Amazon Manquante</a></li>
+              <li><span class="guide-check" aria-hidden="true">✓</span><a href="https://amazon-vat.metamirror.club/b2b-vat-ptax-api-mcp.html">B2B EU VIES VAT &amp; Central Bank FX API/MCP + Free n8n Template</a></li>
             </ul>
           </div>
-          <div class="card">
-            <span class="card-tag amber">Korean Tax Closing &amp; Engineering Diagnostics</span>
-            <h3>Korean Hometax Guides &amp; Technical Compliance Labs</h3>
-            <ul class="feature-list">
-              <li><span class="check-dot">✓</span><a href="https://coupang.metamirror.club/coupang-corporate-card-year-end-closing.html">12월 법인카드 결산·쿠팡캐시 차액 대사 가이드 (Year-End Card Closing)</a></li>
-              <li><span class="check-dot">✓</span><a href="https://coupang.metamirror.club/coupang-excel-download-guide.html">쿠팡 구매내역 엑셀 다운로드 완벽 가이드 (Excel Export Guide)</a></li>
-              <li><span class="check-dot">✓</span><a href="https://coupang.metamirror.club/coupang-receipt-expense-guide.html">쿠팡 카드매출전표·현금영수증 적격증빙 가이드 (Receipt &amp; VAT Guide)</a></li>
-              <li><span class="check-dot">✓</span><a href="https://amazon-vat.metamirror.club/labs/mtc-cbam-specforge-diagnostic.html">EN 10204 3.1 MTC Chemistry, Section 232 &amp; EU CBAM Tariff Estimator</a></li>
-              <li><span class="check-dot">✓</span><a href="https://amazon-vat.metamirror.club/labs/polyyield-ruleguard.html">PolyYield RuleGuard — LP Yield &amp; Resolution Rule Risk Auditor</a></li>
+
+          <div class="guide-panel">
+            <span class="tag amber">South Korea (Coupang / Hometax)</span>
+            <h4>법인카드 결산 · 홈택스 부가세 실무 가이드</h4>
+            <ul class="guide-list">
+              <li><span class="guide-check" aria-hidden="true">✓</span><a href="https://coupang.metamirror.club/hometax-vat-guide.html">1월 부가세 홈택스 선택불공제 실무 가이드</a></li>
+              <li><span class="guide-check" aria-hidden="true">✓</span><a href="https://coupang.metamirror.club/coupang-corporate-card-year-end-closing.html">12월 법인카드 결산·쿠팡캐시 차액 대사 가이드</a></li>
+              <li><span class="guide-check" aria-hidden="true">✓</span><a href="https://coupang.metamirror.club/coupang-excel-download-guide.html">쿠팡 구매내역 엑셀 다운로드 완벽 가이드</a></li>
+              <li><span class="guide-check" aria-hidden="true">✓</span><a href="https://coupang.metamirror.club/coupang-receipt-expense-guide.html">쿠팡 카드매출전표·현금영수증 적격증빙 가이드</a></li>
             </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="use-cases" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">04 · Real-World Store &amp; Community Workflows</span>
+          <h2>Operational Tax, Reconciliation &amp; Compliance Workflows</h2>
+          <p>Built around concrete quarterly closing bottlenecks encountered by European/UK finance teams, Korean SMB bookkeepers, and automated compliance pipelines.</p>
+        </div>
+
+        <div class="workflows-grid">
+          <article class="workflow-card">
+            <span class="tag emerald">EU &amp; UK VAT Workflow</span>
+            <h3>EU &amp; UK Quarterly VAT Filing (DATEV / Xero / QuickBooks)</h3>
+            <p class="wf-block"><strong>Problem:</strong> Mixed non-deductible Order Summaries and missing 3rd-party seller VAT PDFs trigger disallowed input VAT during tax audits.</p>
+            <p class="wf-block"><strong>Local Solution:</strong> Client-side DOM scan separates valid VAT invoices from summaries, generates a 6-language seller follow-up sheet, and compiles a cleanly named local PDF ZIP ready for your <em>Chartered Accountant</em> or <em>Steuerberater</em>.</p>
+            <div class="wf-links">
+              <a href="https://amazon-vat.metamirror.club/vat-reclaim-calculator.html">VAT Reclaim Calculator →</a>
+              <a href="https://chromewebstore.google.com/detail/ligpmhcimochonjakjcbgohdoojckjgg" rel="noopener">Chrome Web Store →</a>
+            </div>
+          </article>
+
+          <article class="workflow-card">
+            <span class="tag amber">South Korea Closing Workflow</span>
+            <h3>South Korea Corporate Card Closing &amp; Jan 25 Hometax Filing</h3>
+            <p class="wf-block"><strong>Problem:</strong> Multi-box Rocket split deliveries create 2–3× order total duplication and Coupang Cash offsets cause mismatches against corporate card statements.</p>
+            <p class="wf-block"><strong>Local Solution:</strong> Order-ID deduplication combined with the exact net card charge formula (<code>Gross − Coupang Cash</code>) exports a 4-sheet UTF-8 BOM Excel workbook ready for <em>세무사</em> review.</p>
+            <div class="wf-links">
+              <a href="https://coupang.metamirror.club/coupang-split-delivery-vat-checker.html">Split-Delivery Checker →</a>
+              <a href="https://chromewebstore.google.com/detail/ogakjogenpophdfifgppijpebigeoinb" rel="noopener">Chrome Web Store →</a>
+            </div>
+          </article>
+
+          <article class="workflow-card">
+            <span class="tag">Enterprise &amp; AI Pipelines</span>
+            <h3>Automated AI &amp; ERP Compliance Pipelines (MCP / n8n / Claude / Cursor)</h3>
+            <p class="wf-block"><strong>Problem:</strong> Brittle HTML scrapers and sunsetting moderation APIs (including Google Perspective API) break automated finance, trade, and ad-safety workflows.</p>
+            <p class="wf-block"><strong>Solution:</strong> Deterministic, open-source Model Context Protocol (MCP) servers delivering structured JSON outputs, publicly auditable on GitHub and indexed across Glama and Apify Store.</p>
+            <div class="wf-links">
+              <a href="#b2b-mcp">Explore B2B MCP Servers →</a>
+              <a href="https://amazon-vat.metamirror.club/b2b-vat-ptax-api-mcp.html">n8n Integration Guide →</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="channels-bar" aria-label="Verified Public Distribution Channels">
+          <div class="channel-item">
+            <strong>Chrome Web Store</strong>
+            <span>2 published MV3 extensions</span>
+          </div>
+          <div class="channel-item">
+            <strong>GitHub Open Source</strong>
+            <span>3 public MCP repositories + public studio hub</span>
+          </div>
+          <div class="channel-item">
+            <strong>Glama MCP Directory</strong>
+            <span>3 indexed servers with live inspectors</span>
+          </div>
+          <div class="channel-item">
+            <strong>Apify Store</strong>
+            <span>4 hosted pay-per-event compliance actors</span>
           </div>
         </div>
       </div>
@@ -123,49 +557,102 @@
     <section id="b2b-mcp" class="section">
       <div class="container">
         <div class="section-head">
-          <span class="eyebrow">AI &amp; Enterprise Workflow Integrations</span>
-          <h2>Public B2B Regulatory &amp; Safety Gate MCP Servers</h2>
-          <p>Deterministic Model Context Protocol (MCP) &amp; REST actors published on Apify Store for Claude, Cursor, n8n, and automated compliance pipelines.</p>
+          <span class="eyebrow">05 · Public B2B Regulatory &amp; Safety Gate MCP Servers</span>
+          <h2>Deterministic Model Context Protocol (MCP) &amp; REST Compliance Actors</h2>
+          <p>Structured JSON compliance endpoints built for Claude, Cursor, n8n, and enterprise finance/trade automation — publicly auditable on GitHub, inspectable on Glama, and runnable on Apify Store.</p>
         </div>
-        <div class="grid-2">
-          <article class="card">
-            <span class="card-tag emerald">EU VIES · BCB PTAX · US Federal Register</span>
-            <h3><a href="https://apify.com/andy_lyu/global-b2b-fx-vat-regulatory-mcp" rel="noopener">Global B2B FX, EU VIES VAT &amp; Federal Register MCP</a></h3>
-            <p>Live European Commission VIES VAT number verification, Brazilian Central Bank PTAX official exchange rates, and US Federal Register regulatory monitoring. Docs &amp; n8n template: <a href="https://amazon-vat.metamirror.club/b2b-vat-ptax-api-mcp.html">Integration Guide →</a></p>
+
+        <div class="mcp-grid">
+          <article class="mcp-card">
+            <span class="tag emerald">EU VIES · BCB PTAX · US Federal Register</span>
+            <h3>Global B2B FX, EU VIES VAT &amp; Federal Register MCP</h3>
+            <p>Live European Commission VIES VAT number verification, Brazilian Central Bank PTAX official exchange rates, and US Federal Register regulatory monitoring with deterministic JSON schemas.</p>
+            <div class="mcp-links">
+              <a href="https://apify.com/andy_lyu/global-b2b-fx-vat-regulatory-mcp" class="mcp-link-pill primary" rel="noopener">Run on Apify Store</a>
+              <a href="https://github.com/ldc861117/global-b2b-compliance-mcp" class="mcp-link-pill" rel="noopener">View Open-Source MCP on GitHub</a>
+              <a href="https://glama.ai/mcp/servers/ldc861117/global-b2b-compliance-mcp" class="mcp-link-pill" rel="noopener">Inspect on Glama</a>
+              <a href="https://amazon-vat.metamirror.club/b2b-vat-ptax-api-mcp.html" class="mcp-link-pill">Docs &amp; n8n Guide</a>
+            </div>
           </article>
-          <article class="card">
-            <span class="card-tag">Mexico DOF · Banxico FIX / UDIS / TIIE</span>
-            <h3><a href="https://apify.com/andy_lyu/mexico-dof-official-gazette-fx-mcp" rel="noopener">Mexico Official Gazette (DOF) &amp; Daily FX/UDIS/TIIE MCP</a></h3>
+
+          <article class="mcp-card">
+            <span class="tag amber">Perspective API Migration · Video Ad Compliance</span>
+            <h3>Perspective API Migration &amp; Multimodal Video Safety Gate MCP</h3>
+            <p>Drop-in toxicity and content moderation migration adapter ahead of the Google Perspective API sunset, paired with multimodal video ad safety gating for automated creative review.</p>
+            <div class="mcp-links">
+              <a href="https://apify.com/andy_lyu/jev-perspective-video-safety-gate-mcp" class="mcp-link-pill primary" rel="noopener">Run on Apify Store</a>
+              <a href="https://github.com/ldc861117/jev-perspective-video-safety-gate-mcp" class="mcp-link-pill" rel="noopener">View Open-Source MCP on GitHub</a>
+              <a href="https://glama.ai/mcp/servers/ldc861117/jev-perspective-video-safety-gate-mcp" class="mcp-link-pill" rel="noopener">Inspect on Glama</a>
+              <a href="https://amazon-vat.metamirror.club/amazon-sbv-ugc-checker.html" class="mcp-link-pill">Browser Companion</a>
+            </div>
+          </article>
+
+          <article class="mcp-card">
+            <span class="tag">US CPSC eFiling · LabScope &amp; Chemical CAS</span>
+            <h3>CPSC eFiling Lab Scope Check &amp; Multi-Region CAS Compliance MCP</h3>
+            <p>Validates CPSC-accepted third-party testing laboratory accreditation scopes for CPSC eFiling readiness and screens chemical CAS registry numbers across multi-region regulatory lists.</p>
+            <div class="mcp-links">
+              <a href="https://apify.com/andy_lyu/cpsc-efiling-labscope-cas-multireg-mcp" class="mcp-link-pill primary" rel="noopener">Run on Apify Store</a>
+              <a href="https://github.com/ldc861117/industrial-compliance-lab-cas-mcp" class="mcp-link-pill" rel="noopener">View Open-Source MCP on GitHub</a>
+              <a href="https://glama.ai/mcp/servers/ldc861117/industrial-compliance-lab-cas-mcp" class="mcp-link-pill" rel="noopener">Inspect on Glama</a>
+            </div>
+          </article>
+
+          <article class="mcp-card">
+            <span class="tag neutral">Mexico DOF · Banxico FIX / UDIS / TIIE</span>
+            <h3>Mexico Official Gazette (DOF) &amp; Daily FX/UDIS/TIIE MCP</h3>
             <p>Official Diario Oficial de la Federación (DOF) legal gazette feeds, SAT fiscal FX rates, UDIS, and TIIE benchmark rates for Latin American ERP and tax reconciliation workflows.</p>
-          </article>
-          <article class="card">
-            <span class="card-tag amber">Perspective API Migration · Video Ad Compliance</span>
-            <h3><a href="https://apify.com/andy_lyu/jev-perspective-video-safety-gate-mcp" rel="noopener">Perspective API Migration &amp; Multimodal Video Safety Gate MCP</a></h3>
-            <p>Drop-in toxicity &amp; moderation migration adapter ahead of the Google Perspective API sunset, paired with multimodal video ad safety gating. Try browser companion: <a href="https://amazon-vat.metamirror.club/amazon-sbv-ugc-checker.html">SBV &amp; UGC Pre-Checker →</a></p>
-          </article>
-          <article class="card">
-            <span class="card-tag">US CPSC eFiling · LabScope &amp; Chemical CAS</span>
-            <h3><a href="https://apify.com/andy_lyu/cpsc-efiling-labscope-cas-multireg-mcp" rel="noopener">CPSC eFiling Lab Scope Check &amp; Multi-Region CAS Compliance MCP</a></h3>
-            <p>Validates CPSC-accepted third-party testing laboratory accreditation scopes for 2026 CPSC eFiling readiness and screens chemical CAS numbers across multi-region regulatory lists.</p>
+            <div class="mcp-links">
+              <a href="https://apify.com/andy_lyu/mexico-dof-official-gazette-fx-mcp" class="mcp-link-pill primary" rel="noopener">Run on Apify Store</a>
+            </div>
           </article>
         </div>
       </div>
     </section>
 
-    <section id="privacy-support" class="section section-alt">
+    <section id="trust-legal" class="section section-alt">
       <div class="container">
-        <div class="grid-2">
-          <div class="card">
-            <span class="card-tag emerald">Privacy &amp; Limited Use Architecture</span>
-            <h3>Zero Server Order Uploads by Design</h3>
-            <p>Our Chrome Extensions parse existing order tables strictly inside your active browser session on explicit user click. Order totals, line items, street addresses, payment cards, and seller invoice PDFs never leave your device. Optional Pro license activation validates only your license key via Creem Merchant of Record.</p>
-          </div>
-          <div class="card">
-            <span class="card-tag">Customer Support &amp; 14-Day Refund SLA</span>
-            <h3>Direct Engineer Support</h3>
-            <p>Questions on VAT/Hometax exports, device resets, or unconditional 14-day Pro license refunds: email <a href="mailto:support@metamirror.club"><strong>support@metamirror.club</strong></a> (1–2 business day response SLA).</p>
-            <p style="font-size: 13.5px; margin-bottom: 0;">Policies: <a href="https://amazon-vat.metamirror.club/privacy.html">Amazon Auditor Privacy</a> · <a href="https://amazon-vat.metamirror.club/terms.html">Terms</a> · <a href="https://amazon-vat.metamirror.club/refund.html">14-Day Refund</a> · <a href="https://coupang.metamirror.club/privacy.html">쿠팡 개인정보처리방침</a></p>
-          </div>
+        <div class="section-head">
+          <span class="eyebrow">06 · Trust Governance, Support SLA &amp; Independent Legal Boundary</span>
+          <h2>Direct Support, Transparent Billing &amp; Legal Non-Affiliation</h2>
+          <p>Clear accountability for accounting teams and security reviewers: direct support channels, Merchant of Record billing transparency, and standalone publisher governance.</p>
+        </div>
+
+        <div class="trust-grid">
+          <article class="trust-card">
+            <span class="tag emerald">Direct Support &amp; Refund SLA</span>
+            <h3>Accountant &amp; User Support</h3>
+            <div class="sla-box">
+              <a href="mailto:support@metamirror.club" class="sla-email">support@metamirror.club</a>
+              <p style="margin-top: 6px; margin-bottom: 0;">1–2 business days response SLA (guaranteed under 3 business days).</p>
+            </div>
+            <p><strong>Support Scope:</strong> EU/UK VAT &amp; Korean Hometax export assistance, Pro license device resets (up to 3 devices per Lifetime Pro key), and unconditional 14-day refunds processed through Creem (<code>creem.io</code>) as Merchant of Record.</p>
+            <div class="policy-group">
+              <div class="policy-row">
+                <strong>Amazon VAT Auditor:</strong>
+                <a href="https://amazon-vat.metamirror.club/privacy.html">Privacy Policy</a>
+                <a href="https://amazon-vat.metamirror.club/terms.html">Terms of Service</a>
+                <a href="https://amazon-vat.metamirror.club/refund.html">14-Day Refund Policy</a>
+              </div>
+              <div class="policy-row">
+                <strong>Coupang Expense Reconciler:</strong>
+                <a href="https://coupang.metamirror.club/privacy.html">Privacy Policy (개인정보처리방침)</a>
+                <a href="https://coupang.metamirror.club/terms.html">Terms of Service</a>
+                <a href="https://coupang.metamirror.club/refund.html">14-Day Refund Policy</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="trust-card">
+            <span class="tag">Independent Publisher Governance</span>
+            <h3>Independent Publisher &amp; Legal Isolation Statement</h3>
+            <ul class="legal-list">
+              <li><strong>Independent Third-Party Publisher:</strong> MetaMirror Tools (<a href="mailto:support@metamirror.club">support@metamirror.club</a>) is an independent browser software studio operating self-contained support, privacy, refund, and compliance governance.</li>
+              <li><strong>Non-Affiliation Notice:</strong> MetaMirror Tools is not affiliated with, endorsed by, or sponsored by Amazon.com, Inc., Coupang Corp., HMRC, BZSt, Korean National Tax Service (Hometax), QuickBooks, Xero, DATEV, or Google.</li>
+              <li><strong>Not Tax or Legal Advice:</strong> All extension exports, spreadsheets, calculators, and diagnostic outputs are deterministic bookkeeping and formatting utilities. They do not constitute tax, accounting, or legal advice; confirm final deductibility and statutory filings with a qualified accountant (<em>Chartered Accountant</em>, <em>Steuerberater</em>, or <em>세무사</em>).</li>
+              <li><strong>Billing &amp; Tax Receipt Transparency:</strong> Optional one-time Pro licenses, VAT/sales tax receipts, and unconditional 14-day refunds are processed by Creem (<code>creem.io</code>) as Merchant of Record.</li>
+            </ul>
+          </article>
         </div>
       </div>
     </section>
@@ -173,9 +660,48 @@
 
   <footer class="site-footer">
     <div class="container">
-      <div class="disclaimer-bar" style="padding-top: 0;">
-        <p><a href="https://amazon-vat.metamirror.club/" style="color: #93c5fd;">Amazon EU/UK VAT Auditor</a> · <a href="https://coupang.metamirror.club/" style="color: #93c5fd;">Coupang Expense Reconciler (KR)</a> · <a href="https://amazon-vat.metamirror.club/vat-reclaim-calculator.html" style="color: #93c5fd;">VAT Calculator</a> · <a href="https://amazon-vat.metamirror.club/missing-vat-tool.html" style="color: #93c5fd;">Missing VAT Generator</a> · <a href="https://coupang.metamirror.club/coupang-split-delivery-vat-checker.html" style="color: #93c5fd;">쿠팡 분리배송 진단기</a> · <a href="https://amazon-vat.metamirror.club/b2b-vat-ptax-api-mcp.html" style="color: #93c5fd;">B2B Compliance MCPs</a> · Support: <a href="mailto:support@metamirror.club" style="color: #6ee7b7;">support@metamirror.club</a></p>
-        <p style="margin-top: 8px;">Independent browser accounting &amp; compliance software publisher. Not affiliated with Amazon.com, Inc. or Coupang Corp. © 2026 MetaMirror Tools.</p>
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <svg width="28" height="28" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect width="36" height="36" rx="9" fill="#1E293B" />
+              <path d="M18 5.5L28 9.75V17.4C28 23.65 23.72 28.92 18 30.75C12.28 28.92 8 23.65 8 17.4V9.75L18 5.5Z" stroke="#10B981" stroke-width="1.8" />
+              <path d="M13 22V13.8L18 18.6L23 13.8V22" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <strong>MetaMirror Tools</strong>
+          </div>
+          <p>100% browser-local privacy tax, VAT, expense reconciliation, and B2B compliance software studio. Zero third-party scripts, zero order server uploads, and verifiable Manifest V3 sandboxing.</p>
+          <p style="margin-top: 10px;">Support: <a href="mailto:support@metamirror.club" style="color: #6ee7b7;">support@metamirror.club</a></p>
+        </div>
+
+        <div>
+          <h4>Extensions &amp; Diagnostics</h4>
+          <ul class="footer-links">
+            <li><a href="https://amazon-vat.metamirror.club/">Amazon EU/UK VAT Auditor</a></li>
+            <li><a href="https://coupang.metamirror.club/">Coupang Expense Reconciler (KR)</a></li>
+            <li><a href="https://amazon-vat.metamirror.club/vat-reclaim-calculator.html">EU/UK VAT Reclaim Calculator</a></li>
+            <li><a href="https://amazon-vat.metamirror.club/missing-vat-tool.html">6-Language Seller Request Tool</a></li>
+            <li><a href="https://coupang.metamirror.club/coupang-split-delivery-vat-checker.html">쿠팡 분리배송·부가세 자가진단기</a></li>
+            <li><a href="https://amazon-vat.metamirror.club/eu-einvoice-excel-reconciler.html">EU EN 16931 XML Reconciler</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>B2B MCPs &amp; Policies</h4>
+          <ul class="footer-links">
+            <li><a href="#b2b-mcp">B2B Compliance MCP Servers</a></li>
+            <li><a href="https://amazon-vat.metamirror.club/b2b-vat-ptax-api-mcp.html">VIES VAT &amp; FX n8n Guide</a></li>
+            <li><a href="https://amazon-vat.metamirror.club/privacy.html">Amazon Auditor Privacy</a></li>
+            <li><a href="https://amazon-vat.metamirror.club/refund.html">Amazon 14-Day Refund</a></li>
+            <li><a href="https://coupang.metamirror.club/privacy.html">Coupang Privacy (개인정보처리방침)</a></li>
+            <li><a href="https://coupang.metamirror.club/refund.html">Coupang 14-Day Refund</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="disclaimer-bar">
+        <p>MetaMirror Tools is an independent third-party browser software publisher and is not affiliated with Amazon.com, Inc., Coupang Corp., HMRC, BZSt, Korean National Tax Service (Hometax), QuickBooks, Xero, DATEV, or Google.</p>
+        <p>Outputs are deterministic bookkeeping utilities and do not constitute tax, accounting, or legal advice. Optional Pro licenses and 14-day refunds are processed by Creem (creem.io) as Merchant of Record. © 2026 MetaMirror Tools.</p>
       </div>
     </div>
   </footer>
